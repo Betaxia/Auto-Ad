@@ -1,0 +1,13 @@
+--------- beginning of main
+06-06 14:19:30.138 15998 15998 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@89722cf
+--------- beginning of system
+06-06 14:19:30.171 15998 15998 I PhoneWindow: initSystemUIColor
+06-06 14:19:30.168 15998 15998 I chatty  : uid=10318(com.team108.xiaodupi) identical 1 line
+06-06 14:19:32.914 15998 15998 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@f21e887
+06-06 14:19:32.945 15998 15998 I PhoneWindow: initSystemUIColor
+06-06 14:19:32.943 15998 15998 I chatty  : uid=10318(com.team108.xiaodupi) identical 1 line
+06-06 14:19:36.275 15998 15998 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@c6e0212
+06-06 14:19:36.309 15998 15998 I PhoneWindow: initSystemUIColor
+06-06 14:19:36.307 15998 15998 I chatty  : uid=10318(com.team108.xiaodupi) identical 3 lines
+06-06 14:19:37.399 15998 16072 E NetdClient: querySockNetidForUid nid:0, uid:10318, command.cmdId:11, id:0
+06-06 14:19:37.608 15998 16084 I awcn.TnetSpdySession: |[seq:23564717.AWCN1_1] ping receive Host:https://acs4public.m.taobao.com id:3
